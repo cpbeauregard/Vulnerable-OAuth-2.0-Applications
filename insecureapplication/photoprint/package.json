@@ -5,12 +5,12 @@
   "main": "app.js",
   "dependencies": {
     "body-parser": "^1.18.3",
-    "cookie-parser": "^1.4.3",
-    "express": "^4.16.3",
-    "express-session": "^1.15.6",
-    "node-rest-client": "^2.5.0",
-    "pug": "^2.0.3",
-    "simple-oauth2": "^1.6.0"
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.0",
+    "express-session": "^1.19.0",
+    "node-rest-client": "^3.1.1",
+    "pug": "^3.0.3",
+    "simple-oauth2": "^5.1.0"
   },
   "devDependencies": {},
   "scripts": {
